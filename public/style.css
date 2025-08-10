@@ -1,0 +1,116 @@
+/* General chat container */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ece5dd;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+#header {
+    background: linear-gradient(135deg, #06d050, #128c7e);
+    color: white;
+    padding: 2px;
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    margin-bottom: 3px;
+}
+
+#chatContainer {
+    width: 400px;
+    height: 500px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.2);
+}
+
+/* Message area */
+#messages {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background-color: #e5ddd5;
+}
+
+/* Input area */
+#inputContainer {
+    display: flex;
+    border-top: 1px solid #ccc;
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+
+#message {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    background-color: white;
+    font-size: 14px;
+}
+
+#sendBtn {
+    background-color: #128C7E;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin-left: 8px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+#sendBtn:hover {
+    background-color: #075E54;
+}
+
+/* System messages */
+.system-message {
+    text-align: center;
+    font-size: 12px;
+    color: gray;
+    margin: 5px 0;
+}
+
+/* Chat bubbles */
+.message {
+    max-width: 70%;
+    padding: 8px 12px;
+    margin: 5px 0;
+    border-radius: 7px;
+    font-size: 14px;
+    word-wrap: break-word;
+    clear: both;
+}
+
+.self-message {
+    background-color: #DCF8C6;
+    margin-left: auto;
+    border-bottom-right-radius: 0;
+}
+
+.other-message {
+    background-color: white;
+    margin-right: auto;
+    border-bottom-left-radius: 0;
+}
+
+.username {
+    display: block;
+    font-weight: bold;
+    font-size: 12px;
+    color: #075E54;
+    margin-bottom: 2px;
+}
+
+.message-text {
+    font-size: 14px;
+}
